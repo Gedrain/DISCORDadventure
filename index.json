@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "name": "Мировой путевод · DISCORDadventure",
+  "description": "Двусторонний перевод в Discord для Android. Автор gedrain.",
+  "plugins": {
+    "com.discordadventure.mobile": {
+      "name": "DiscordAdventure Mobile",
+      "description": "40 языков, свой пол и настройки языка и пола собеседников. Удерживайте кнопку «Мировой путевод» для настройки.",
+      "author": "gedrain",
+      "channels": {
+        "latest": "1.8.0"
+      },
+      "versions": {
+        "1.8.0": {
+          "url": "https://raw.githubusercontent.com/Gedrain/DISCORDadventure/main/pool/com.discordadventure.mobile@1.8.0.zip",
+          "sha256": "4faed9d9091da04a0a78f157260cb76e55af0342d8607d94580f18e26753eb08",
+          "size": 71162,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
